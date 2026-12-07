@@ -6,7 +6,7 @@ ML research engineer who designs and builds across the stack: self-supervised mo
 
 - [EEG Emotion Decoding](https://github.com/sapphire-cision/eeg_emotion_decoding): leakage-controlled EEG emotion decoding with nested leave-one-session-out evaluation and inductive vs transductive normalization.
 - [Weather Bubbles](https://github.com/sapphire-cision/weather_bubbles): iOS and iMessage prototype that shows the forecast along a route at the time you reach each point.
-- [prose_screen](https://github.com/sapphire-cision/prose_screen): Vale linter and Claude skill that screen drafts for the tells of AI-generated writing.
+- [Prose Screen](https://github.com/sapphire-cision/prose_screen): Vale linter and Claude skill that screen drafts for the tells of AI-generated writing.
 - [Drift Nudge](https://github.com/sapphire-cision/drift_nudge): macOS focus tool that spots runs of distracting browsing and app use from local history.
 
 **Earlier prototypes**
