@@ -1,6 +1,6 @@
 # Lucas Wozniak
 
-ML research engineer working on self-supervised models for mental health data. Before that, six years designing and building AR and VR.
+ML research engineer who designs and builds across the stack: self-supervised models for mental health data, iOS and macOS apps, and prototypes that pair sensors (EEG, eye tracking, location) with spatial and audio interfaces. Before ML, six years of product design and engineering in AR and VR.
 
 **Recent work**
 
@@ -9,7 +9,7 @@ ML research engineer working on self-supervised models for mental health data. B
 - [prose_screen](https://github.com/sapphire-cision/prose_screen): Vale linter and Claude skill that screen drafts for the tells of AI-generated writing.
 - [drift_nudge](https://github.com/sapphire-cision/drift_nudge): macOS focus tool that spots runs of distracting browsing and app use from local history.
 
-**Earlier XR work**
+**Earlier prototypes**
 
 - [underground_waterways](https://github.com/sapphire-cision/underground_waterways): Unity AR songlines that trace the Gowanus Canal's buried waterways with spatial audio, anchored with ARCore Geospatial.
 - [Audio labyrinth demo](https://sapphire-cision.github.io/dis_audio_labyrinth_demo/): playable WebGL build of a Mindwalk mindfulness episode.
