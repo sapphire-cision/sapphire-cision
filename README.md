@@ -14,4 +14,4 @@ ML research engineer who designs and builds across the stack: self-supervised mo
 - [Underground Waterways](https://github.com/sapphire-cision/underground_waterways): Unity AR songlines that trace the Gowanus Canal's buried waterways with spatial audio, anchored with ARCore Geospatial.
 - [Audio Labyrinth Demo](https://sapphire-cision.github.io/dis_audio_labyrinth_demo/): playable WebGL build of a Mindwalk mindfulness episode.
 
-Portfolio: [lucaswoz.art](https://www.lucaswoz.art)
+Portfolio: [lucaswoz.pages.dev](https://lucaswoz.pages.dev)
