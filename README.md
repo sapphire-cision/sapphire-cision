@@ -1,6 +1,6 @@
 # Lucas Wozniak
 
-ML research engineer who designs and builds across the stack: self-supervised models for mental health data, iOS and macOS apps, and prototypes that pair sensors (EEG, eye tracking, location) with spatial and audio interfaces. Before ML, six years of product design and engineering in AR and VR.
+ML research engineer who designs and builds across the stack: self-supervised models for mental health data, iOS and macOS apps, and prototypes that pair sensors (EEG, eye tracking, and location) with spatial and audio interfaces. Before ML, six years of product design and engineering in AR and VR.
 
 **Recent work**
 
