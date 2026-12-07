@@ -11,7 +11,7 @@ ML research engineer working on self-supervised models for mental health data. B
 
 **Earlier XR work**
 
-- [GowanusAR](https://github.com/sapphire-cision/GowanusAR_Geospatial_Challenge_Submission): AR walking tour of the Gowanus Canal's history and land use.
+- [underground_waterways](https://github.com/sapphire-cision/underground_waterways): Unity AR songlines that trace the Gowanus Canal's buried waterways with spatial audio, anchored with ARCore Geospatial.
 - [Audio labyrinth demo](https://sapphire-cision.github.io/dis_audio_labyrinth_demo/): playable WebGL build of a Mindwalk mindfulness episode.
 
 Portfolio: [lucaswoz.art](https://www.lucaswoz.art)
