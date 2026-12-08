@@ -5,6 +5,7 @@ ML research engineer. I work on self-supervised models for mental health data an
 **Research and ML**
 
 - [EEG Emotion Decoding](https://github.com/sapphire-cision/eeg_emotion_decoding): leakage-controlled EEG emotion decoding with nested leave-one-session-out evaluation and inductive vs transductive normalization.
+- [Questionnaire MAE Walkthrough](https://github.com/sapphire-cision/questionnaire_mae_walkthrough): teaching-scale masked autoencoder for mixed clinical questionnaires on synthetic data, evaluated against simple baselines.
 
 **Research tooling**
 
