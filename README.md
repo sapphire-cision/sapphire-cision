@@ -20,5 +20,3 @@ ML research engineer. I work on self-supervised models for mental health data an
 - [Underground Waterways](https://github.com/sapphire-cision/underground_waterways): Unity AR songlines that trace the Gowanus Canal's buried waterways with spatial audio, anchored with ARCore Geospatial.
 - [Drift Nudge](https://github.com/sapphire-cision/drift_nudge): macOS focus tool that spots runs of distracting browsing and app use from local history.
 - [Audio Labyrinth Demo](https://sapphire-cision.github.io/dis_audio_labyrinth_demo/): playable WebGL build of a Mindwalk mindfulness episode.
-
-Portfolio: [lucaswoz.pages.dev](https://lucaswoz.pages.dev)
