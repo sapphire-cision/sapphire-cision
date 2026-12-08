@@ -18,7 +18,6 @@ ML research engineer. I work on self-supervised models for mental health data an
 
 - [Weather Bubbles](https://github.com/sapphire-cision/weather_bubbles): iOS and iMessage prototype that shows the forecast along a route at the time you reach each point.
 - [Underground Waterways](https://github.com/sapphire-cision/underground_waterways): Unity AR songlines that trace the Gowanus Canal's buried waterways with spatial audio, anchored with ARCore Geospatial.
-- [Prose Screen](https://github.com/sapphire-cision/prose_screen): Vale linter and Claude skill that screen drafts for the tells of AI-generated writing.
 - [Drift Nudge](https://github.com/sapphire-cision/drift_nudge): macOS focus tool that spots runs of distracting browsing and app use from local history.
 - [Audio Labyrinth Demo](https://sapphire-cision.github.io/dis_audio_labyrinth_demo/): playable WebGL build of a Mindwalk mindfulness episode.
 
